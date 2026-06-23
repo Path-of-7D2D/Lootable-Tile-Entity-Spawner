@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<configs>
+
+	<append xpath="/templates">
+		<lootable_tile_entity_entry width="1020" height="34">
+			<rect name="entry" width="${width}" height="${height}" controller="LootableTileEntitySpawner.LootableTileEntityList+EntryController, LootableTileEntitySpawner" style="press, hover, scroll" on_doubleclick="true" sound_play_on_hover="[default_hover]">
+				<sprite depth="1" name="rowBackground" sprite="menu_empty3px" pos="0,0" width="${width}" height="${height}" color="[black]" type="sliced" fillcenter="true" globalopacitymod="0.35" visible="{hasentry}" />
+				<sprite depth="2" name="selection" sprite="menu_empty3px" pos="0,0" width="${width}" height="${height}" color="[mediumGrey]" type="sliced" fillcenter="true" globalopacitymod="0.45" visible="{hovered}" />
+				<sprite depth="3" name="selected" sprite="menu_empty3px" pos="0,0" width="${width}" height="${height}" color="[white]" type="sliced" fillcenter="true" globalopacitymod="0.18" visible="{isselected}" />
+				<label depth="4" name="name" pos="8,-7" width="330" height="24" text="{name}" font_size="24" justify="left" pivot="top_left" />
+				<label depth="4" name="blockName" pos="350,-8" width="320" height="24" text="{blockname}" font_size="22" justify="left" pivot="top_left" color="[lightGrey]" />
+				<label depth="4" name="lootList" pos="682,-8" width="225" height="24" text="{lootlist}" font_size="22" justify="left" pivot="top_left" color="[lightGrey]" />
+				<label depth="4" name="flags" pos="916,-8" width="96" height="24" text="{flags}" font_size="20" justify="left" pivot="top_left" color="[mediumGrey]" />
+			</rect>
+		</lootable_tile_entity_entry>
+	</append>
+
+</configs>
